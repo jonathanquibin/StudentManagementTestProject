@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="StudentLibrary/StudentLibrary.vbproj" />
+  <Project Path="StudentManagement/StudentManagement.vbproj" />
+</Solution>

@@ -1,0 +1,71 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RootNamespace>StudentManagement</RootNamespace>
+    <StartupObject>Sub Main</StartupObject>
+    <UseWindowsForms>true</UseWindowsForms>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionStrict>On</OptionStrict>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Windows.Forms" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\StudentLibrary\StudentLibrary.vbproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="frmStudentManagement.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmStudentManagement.Designer.vb">
+      <DependentUpon>frmStudentManagement.vb</DependentUpon>
+    </Compile>
+    <EmbeddedResource Update="frmStudentManagement.resx">
+      <DependentUpon>frmStudentManagement.vb</DependentUpon>
+    </EmbeddedResource>
+    <Compile Update="frmAddStudent.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmAddStudent.Designer.vb">
+      <DependentUpon>frmAddStudent.vb</DependentUpon>
+    </Compile>
+    <EmbeddedResource Update="frmAddStudent.resx">
+      <DependentUpon>frmAddStudent.vb</DependentUpon>
+    </EmbeddedResource>
+    <Compile Update="frmEditStudent.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmEditStudent.Designer.vb">
+      <DependentUpon>frmEditStudent.vb</DependentUpon>
+    </Compile>
+    <EmbeddedResource Update="frmEditStudent.resx">
+      <DependentUpon>frmEditStudent.vb</DependentUpon>
+    </EmbeddedResource>
+    <Compile Update="frmStudentDetails.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmStudentDetails.Designer.vb">
+      <DependentUpon>frmStudentDetails.vb</DependentUpon>
+    </Compile>
+    <EmbeddedResource Update="frmStudentDetails.resx">
+      <DependentUpon>frmStudentDetails.vb</DependentUpon>
+    </EmbeddedResource>
+    <Compile Update="frmDeleteStudent.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmDeleteStudent.Designer.vb">
+      <DependentUpon>frmDeleteStudent.vb</DependentUpon>
+    </Compile>
+    <EmbeddedResource Update="frmDeleteStudent.resx">
+      <DependentUpon>frmDeleteStudent.vb</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+
+</Project>
